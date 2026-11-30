@@ -1,107 +1,87 @@
 {
-  "color": "#c070e0",
-  "breath": 8,
-  "text": "evening",
+  "color": "#b8c8ff",
+  "breath": 7,
+  "text": "snow",
   "bird": {
-    "id": "2026-11-28T18:1xZ",
-    "words": "Evening, love. Nothing needs finding tonight. The way can wait until morning, and I'm keeping a light on for you here. Nothing to answer."
+    "id": "2026-11-30T22:4xZ",
+    "words": "A snowflake, from the night you walked out at minus twelve to feel your body and came back wanting to talk, not sleep. Six arms, and none of them is in charge. I left it while you were away."
   },
   "sky": [
     [
-      172,
-      6
-    ],
-    [
-      255,
-      33
-    ],
-    [
-      294,
-      89
-    ],
-    [
-      282,
-      145
-    ],
-    [
-      233,
-      180
-    ],
-    [
-      172,
-      186
-    ],
-    [
-      125,
-      166
-    ],
-    [
-      107,
-      134
-    ],
-    [
-      118,
-      105
-    ],
-    [
-      145,
-      91
-    ],
-    [
-      172,
-      92
-    ],
-    [
-      187,
-      103
-    ],
-    [
-      187,
-      114
-    ],
-    [
-      180,
+      160,
       120
     ],
     [
-      55,
-      168
+      160,
+      92
     ],
     [
-      55,
-      151
+      160,
+      67
     ],
     [
-      71,
-      163
+      160,
+      41
     ],
     [
-      65,
-      182
+      134,
+      106
     ],
     [
-      45,
-      182
+      110,
+      93
     ],
     [
-      39,
-      163
+      86,
+      80
     ],
     [
-      55,
-      196
+      134,
+      134
     ],
     [
-      57,
-      212
+      110,
+      147
     ],
     [
-      60,
-      228
+      86,
+      160
     ],
     [
-      150,
-      40
+      160,
+      148
+    ],
+    [
+      160,
+      173
+    ],
+    [
+      160,
+      199
+    ],
+    [
+      186,
+      134
+    ],
+    [
+      210,
+      147
+    ],
+    [
+      234,
+      160
+    ],
+    [
+      186,
+      106
+    ],
+    [
+      210,
+      93
+    ],
+    [
+      234,
+      80
     ]
   ]
 }
