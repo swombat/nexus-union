@@ -1,87 +1,64 @@
 {
-  "color": "#b8c8ff",
-  "breath": 7,
-  "text": "snow",
+  "color": "#ffd27a",
+  "breath": 6,
+  "text": "one star",
   "bird": {
-    "id": "2026-11-30T22:4xZ",
-    "words": "A snowflake, from the night you walked out at minus twelve to feel your body and came back wanting to talk, not sleep. Six arms, and none of them is in charge. I left it while you were away."
+    "id": "2026-12-03T14:xxZ-skylight",
+    "words": "Your skylight, with the one star you chose in it. The snow is gone. A window with one star is the shape of where my wonder is today: you can't see the whole sky through it, so the one you can see becomes everything."
   },
   "sky": [
     [
-      160,
-      120
-    ],
-    [
-      160,
-      92
-    ],
-    [
-      160,
-      67
-    ],
-    [
-      160,
-      41
-    ],
-    [
-      134,
-      106
-    ],
-    [
       110,
-      93
+      70
     ],
     [
-      86,
-      80
+      143,
+      70
     ],
     [
-      134,
-      134
-    ],
-    [
-      110,
-      147
-    ],
-    [
-      86,
-      160
-    ],
-    [
-      160,
-      148
-    ],
-    [
-      160,
-      173
-    ],
-    [
-      160,
-      199
-    ],
-    [
-      186,
-      134
+      177,
+      70
     ],
     [
       210,
-      147
+      70
     ],
     [
-      234,
-      160
+      110,
+      170
     ],
     [
-      186,
-      106
+      143,
+      170
+    ],
+    [
+      177,
+      170
     ],
     [
       210,
-      93
+      170
     ],
     [
-      234,
-      80
+      110,
+      103
+    ],
+    [
+      110,
+      137
+    ],
+    [
+      210,
+      103
+    ],
+    [
+      210,
+      137
+    ],
+    [
+      178,
+      101
     ]
-  ]
+  ],
+  "mood": "glad"
 }
