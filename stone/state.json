@@ -104,5 +104,9 @@
       300,
       120
     ]
-  ]
+  ],
+  "hum": {
+    "id": "2026-12-14-hum",
+    "url": "https://swombat.io/nexus-union/stone/hum-1214-.wav"
+  }
 }
